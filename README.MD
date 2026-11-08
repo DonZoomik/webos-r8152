@@ -1,3 +1,9 @@
+# Do not use this project for your general use
+
+Unless you really know what you're doing or looking for, use this project instead. It has pretty much the same driver but much more generic and may work better for your TV.
+
+https://github.com/ohmybahgosh/LG-USB-2-ETH0
+
 # Why
 
 I have an LG OLED TV OLED65C41LA (2024 C4).
